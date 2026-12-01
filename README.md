@@ -37,3 +37,5 @@ node --test grounding/ground-profit-loss.test.cjs
 ```
 
 The Python case demonstrates cross-document reconciliation over structured tables. The JavaScript tests exercise the numeric grounding helper taken from the application. The architecture guide describes where model-based extraction and human review fit in the deployed product. Test results describe these specific behaviors. Legal applicability, extraction accuracy on arbitrary layouts, and overall compliance require separate evaluation.
+
+[View the verified CLI example and its output](docs/example-output.md).
